@@ -1,0 +1,36 @@
+---
+import WhatsAppIcon from './WhatsAppIcon.astro'
+import { whatsappHref } from '../config/site'
+
+interface Props {
+  projectTitle: string
+}
+
+const { projectTitle } = Astro.props
+const message = `Hola Digital Node, vi el caso ${projectTitle} y me gustaría algo similar para mi negocio.`
+---
+
+<section
+  class="relative mt-10 overflow-hidden rounded-2xl border border-brand-500/25 bg-gradient-to-br from-brand-900/90 to-brand-950 p-8"
+>
+  <h2 class="text-xl font-bold text-white sm:text-2xl">¿Quieres un proyecto similar?</h2>
+  <p class="mt-3 max-w-lg text-brand-100/90">
+    Escríbenos por WhatsApp con tu idea. Te respondemos con tiempos y una propuesta orientativa,
+    sin compromiso.
+  </p>
+  <a
+    href={whatsappHref(message)}
+    target="_blank"
+    rel="noopener noreferrer"
+    class="btn-whatsapp mt-6 gap-2"
+  >
+    <WhatsAppIcon />
+    Abrir WhatsApp
+  </a>
+  <p class="mt-4 text-sm text-brand-200/70">
+    También puedes ver
+    <a href="/#contacto" class="font-medium text-brand-400 hover:text-brand-200">
+      contacto y email en inicio
+    </a>.
+  </p>
+</section>

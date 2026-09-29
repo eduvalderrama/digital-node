@@ -1,27 +1,33 @@
-# Digital Node — Landing page
+# Digital Node (Astro)
 
-Fictional digital agency for **The Accelerator** (Workana). Web design and maintenance for local businesses in **Lima, Peru**.
+Landing de una sola página para **The Accelerator** (Workana), con casos de estudio en rutas aparte.
+
+## Estructura
+
+| URL | Contenido |
+|-----|-----------|
+| `/` | Toda la landing: inicio, servicios, portafolio, proceso, testimonios, contacto |
+| `/portafolio/[slug]` | Detalle de un proyecto (enlace desde la home) |
+
+El menú usa anclas: `#servicios`, `#portafolio`, `#proceso`, `#testimonios`, `#contacto`.
 
 ## Stack
 
-- React + TypeScript
-- Vite
-- Tailwind CSS 4 (`@tailwindcss/vite`)
+- [Astro](https://astro.build)
+- Tailwind CSS 4
 
-## Commands
+## Comandos
 
 ```bash
-npm install
-npm run dev
-npm run build
+pnpm install
+pnpm dev
+pnpm build
 ```
 
-## Personalizar contacto
+## Contacto
 
-En `src/App.tsx` cambia `WHATSAPP_NUMBER` y `EMAIL` por tus datos reales (o deja los ficticios para la tarea).
+Edita `src/config/site.ts`.
 
-## Deploy (Vercel)
+## Vercel
 
-1. Sube el repo a GitHub o conecta la carpeta en [Vercel](https://vercel.com).
-2. Framework: **Vite** · Build: `npm run build` · Output: `dist`.
-3. Entrega: URL publicada + captura a **mentoria@workana.com**.
+Framework **Astro**, build `pnpm build`, output `dist`.

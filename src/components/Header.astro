@@ -1,0 +1,41 @@
+---
+const pathname = Astro.url.pathname
+const onHome = pathname === '/'
+
+function navHref(hash: string) {
+  return onHome ? hash : `/${hash}`
+}
+
+function navClass(_hash: string) {
+  return 'text-brand-100 transition duration-200 hover:text-white hover:underline underline-offset-4'
+}
+
+const links = [
+  { hash: '#inicio', label: 'Inicio' },
+  { hash: '#servicios', label: 'Servicios' },
+  { hash: '#portafolio', label: 'Portafolio' },
+  { hash: '#proceso', label: 'Proceso' },
+  { hash: '#testimonios', label: 'Testimonios' },
+  { hash: '#contacto', label: 'Contacto' },
+]
+---
+
+<header class="sticky top-0 z-10 border-b border-white/10 bg-brand-950/90 backdrop-blur-md">
+  <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-6 py-4">
+    <a href={navHref('#inicio')} class="shrink-0 transition duration-200 hover:opacity-90">
+      <img src="/logo.svg" alt="Digital Node" class="h-9 w-auto" />
+    </a>
+    <nav class="hidden items-center gap-5 text-sm font-medium lg:flex xl:gap-6">
+      {
+        links.map((link) => (
+          <a href={navHref(link.hash)} class={navClass(link.hash)}>
+            {link.label}
+          </a>
+        ))
+      }
+    </nav>
+    <a href={navHref('#contacto')} class="btn-nav whitespace-nowrap">
+      Contactar
+    </a>
+  </div>
+</header>
