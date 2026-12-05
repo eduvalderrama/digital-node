@@ -11,7 +11,7 @@ export const processSteps: ProcessStep[] = [
     step: '01',
     title: 'Conversación inicial',
     description:
-      'Por WhatsApp o videollamada: entendemos tu negocio, objetivos y plazos. Sin tecnicismos innecesarios.',
+      'En una conversación inicial: entendemos tu negocio, objetivos y plazos. Sin tecnicismos innecesarios.',
     duration: '1–2 días',
     icon: 'chat',
   },

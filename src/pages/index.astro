@@ -4,7 +4,7 @@ import WhatsAppCta from '../components/WhatsAppCta.astro'
 import TestimonialCard from '../components/TestimonialCard.astro'
 import SectionHeading from '../components/SectionHeading.astro'
 import ProcessTimeline from '../components/ProcessTimeline.astro'
-import { site, whatsappHref } from '../config/site'
+import { site } from '../config/site'
 import { services } from '../data/services'
 import { projects } from '../data/projects'
 import { testimonials } from '../data/testimonials'
@@ -42,13 +42,8 @@ const sectionClass = 'scroll-mt-24 border-t border-white/10 px-6 py-20'
           clientes.
         </p>
         <div class="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row lg:justify-start">
-          <a
-            href={whatsappHref()}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn-primary w-full sm:w-auto"
-          >
-            Escríbenos por WhatsApp
+          <a href="#contacto" class="btn-primary w-full sm:w-auto">
+            Ver contacto (demo)
           </a>
           <a href="#portafolio" class="btn-outline w-full sm:w-auto">
             Ver portafolio
